@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-black text-white">
+
+  <nav class="navbar navbar-expand-lg bg-black navbar-dark  py-5 " id="navbar-example">
+    <div class="container">
+      <a class="navbar-brand fw-bolder d-flex flex-row justify-content-center align-items-center" href="#">
+        <img src="image/logo (1).png" alt="">
+        <div class="d-flex flex-column ps-3">
+          <span>Weather</span>
+          <span class="tagline">tagline goes here</span>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link me-3 text-capitalize position-relative active" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-capitalize  me-3 " href="#News">News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-capitalize  me-3 " href="#Live cameras">Live cameras</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-capitalize  me-3 " href="#Photos">Photos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-capitalize  me-3 " href="#Contact">Contact</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+  <!-- <===header===> -->
+  <header class="headerImg ">
+    <div class="container ">
+      <div class="overLayer mb-5 d-flex flex-column  align-items-center">
+
+        <div  class="input-group input-group-lg rounded-pill overflow-hidden  ">
+          <input id="input" class="bg-black form-control border-0 text-white  " type="text" name="your location"
+            placeholder="Find your location... ">
+          <button id="button" class="rounded-pill ">Find</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ====>weather<====== -->
+  <section class="weather">
+    <div class=" container mt-5 ">
+      <div class="row g-0 align-content-stretch " id="rowData">
+         <!-- <div class="col-md-4 rounded-5">
+          <div class="inner  ">
+            <div class="date d-flex justify-content-between p-2">
+              <span>Thursday</span>
+              <span>11September</span>
+            </div>
+            <div class="firstCard">
+              <div class="location">cairo</div>
+              <div class="degree">
+                <div class="num">26.3
+                  <suP>o</suP>C
+                </div>
+                <div class="weatherIcon">
+                  <img src="image/113.png" width="150" alt="weather">
+                </div>
+              </div>
+              <div class="custom">Partly cloudy</div>
+              <span><img src="image/icon-umberella.png" alt="icon-umberella"> 20%</span>
+              <span><img src="image/icon-wind.png" alt="icon-wind"> 18km/h</span>
+              <span><img src="image/icon-compass.png" alt="icon-compass"> East</span>
+            </div>
+
+          </div>
+        </div> 
+        <div class="col-md-4">
+          <div class="inner ">
+            <div class="friday p-2">
+              <span>Friday</span>
+            </div>
+            <div class="secondCard">
+              <div class="sunIcon">
+                <img src="image/113 (1).png" alt="sunny">
+              </div>
+              <div class="num">26.3
+                <suP>o</suP>C
+              </div>
+              <small class="fs-5 text-secondary p-2">23.2
+                <sup>o</sup>
+              </small>
+
+              <div class="custom2">sunny</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="inner ">
+            <div class="Saturday p-2">
+              <span>Friday</span>
+            </div>
+            <div class="thirdCard">
+              <div class="sunIcon">
+                <img src="image/113 (1).png" alt="sunny">
+              </div>
+              <div class="num">26.3
+                <suP>o</suP>C
+              </div>
+              <small class="fs-5 text-secondary p-2">23.2
+                <sup>o</sup>
+              </small>
+
+              <div class="custom2">sunny</div>
+            </div>
+          </div>
+        </div>  -->
+        
+        
+      </div>
+    </div>
+  </section>
+  <!-- =====>subscribe<====== -->
+  <section class="subscribe bg-success bg-dark mt-0">
+      <div class="icons ">
+            <i class="fa-brands fa-facebook-f fs-4"></i>
+            <i class="fa-brands fa-twitter fs-4"></i>
+            <i class="fa-brands fa-golang fs-4"></i>
+            <i class="fa-brands fa-pinterest fs-4"></i>
+          </div>
+    <div class="input-group input-group-lg rounded-pill overflow-hidden  ">
+          <input class="bg-black form-control border-0 text-white  " type="text" name="your location"
+            placeholder="Enter your email to subscribe ">
+          <button class="rounded-pill ">Subscribe</button>
+          
+        </div>
+       <p class="text-secondary m-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+
+
+  </section>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
